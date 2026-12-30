@@ -1,9 +1,15 @@
 # X-Fi DSP for Linux
 
+> [!WARNING]
+> ## This project is no longer actively developed
+> **Its successor is [xfi-open-dsp](https://github.com/Goophammer/xfi-open-dsp).** It runs a custom open source program on the card's DSP and needs nothing from Creative: no Windows driver to download, no firmware to extract.
+>
+> **This version still works** and stays here for everyone who wants to try or use it. No new features are planned, but bug fixes and other improvements are welcome as pull requests.
+>
+> Only one of the two can be installed at a time: [how to switch](https://github.com/Goophammer/xfi-open-dsp#install).
+
 **Run the Sound Blaster X-Fi's own DSP effects on Linux: CMSS-3D headphone surround, EAX rooms, voice effects, Crystalizer, EQ, SVM, Bass Boost and more.**
 
-> [!IMPORTANT]
-> **Status: test release.** Developed and tested on a Sound Blaster X-Fi XtremeGamer (SB073x) and an X-Fi Titanium Fatal1ty (SB0880 board, sold as SB0886), with SB0460 XtremeMusic support based on community testing. Reports from other cards are very welcome.
 
 The normal Linux driver plays sound through the X-Fi but leaves its DSP unused. This project starts the DSP the way Creative's Windows driver does, so the effects run on the card itself. Games and movies send up to 7.1 audio, the card turns it into surround for your headphones, and the taskbar volume and microphone work as usual.
 
